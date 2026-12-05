@@ -166,6 +166,11 @@ namespace ContosoOrderProcessor
                 { "SendGrid:ApiKey", "SendGrid__ApiKey" },
                 { "PayPal:ClientId", "PayPal__ClientId" },
                 { "PayPal:ClientSecret", "PayPal__ClientSecret" },
+                { "STRIPE_API_KEY", "STRIPE_API_KEY" },
+                { "SQUARE_ACCESS_TOKEN", "SQUARE_ACCESS_TOKEN" },
+                { "MAILGUN_API_KEY", "MAILGUN_API_KEY" },
+                { "SMTP_USERNAME", "SMTP_USERNAME" },
+                { "SMTP_PASSWORD", "SMTP_PASSWORD" },
                 { "Database:ConnectionString", "Database__ConnectionString" },
                 { "GitHub:PersonalAccessToken", "GitHub__PersonalAccessToken" },
                 { "Npm:Token", "Npm__Token" }
